@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.egg-info/
+*.egg
+.venv/
+.env
+.env.*
+.venv*/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+coverage/
+dist/
+build/
+
+# Data & artifacts
+data/
+!data/README.md
+artifacts/
+logs/
+tensorboard/
+
+# OS
+.DS_Store
+Thumbs.db

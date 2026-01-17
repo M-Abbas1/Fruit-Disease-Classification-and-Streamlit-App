@@ -1,0 +1,15 @@
+data:
+  train_dir: "/kaggle/input/new-plant-diseases-dataset/.../train"
+  valid_dir: "/kaggle/input/new-plant-diseases-dataset/.../valid"
+  image_size: [224, 224]
+  batch_size: 32
+  seed: 42
+
+training:
+  epochs: 30
+  lr: 0.0001
+  freeze_base: true
+  augment: true
+
+artifacts:
+  artifact_dir: "/artifacts"
